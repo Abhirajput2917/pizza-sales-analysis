@@ -7,7 +7,7 @@ The goal of this project is to convert raw sales data into meaningful insights t
 
 ---
 
-## 🛠 Tools & Technologies
+## Tools & Technologies
 - Microsoft SQL Server  
 - Microsoft Excel (Pivot Tables, Charts, Dashboards)  
 - CSV Dataset  
